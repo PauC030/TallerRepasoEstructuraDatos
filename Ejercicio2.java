@@ -1,8 +1,6 @@
 public class Ejercicio2 {
      public static void main(String[] args) {
-        
         int[] numeros = {12, 5, 8, 20, 3, 15, 7, 10};
-        
         int suma = 0;
         int mayor = numeros[0];
         int menor = numeros[0];

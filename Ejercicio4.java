@@ -2,7 +2,7 @@ public class Ejercicio4 {
      public static int busquedaBinaria(int[] arr, int objetivo) {
         int inicio = 0;
         int fin = arr.length - 1;
-
+        
         while (inicio <= fin) {
             int medio = (inicio + fin) / 2;
 

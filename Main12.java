@@ -57,7 +57,6 @@ class Triangulo extends Figura {
 
 public class Main12 {
     public static void main(String[] args) {
-
         Figura[] figuras = new Figura[3];
 
         figuras[0] = new Circulo(2);

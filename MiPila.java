@@ -3,8 +3,7 @@ public class MiPila {
 
 private int[] datos;
     private int tope;
-
-    // Constructor
+    
     public MiPila(int capacidad) {
         datos = new int[capacidad];
         tope = -1;

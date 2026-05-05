@@ -3,7 +3,6 @@ public class Ejercicio11 {
     static int N = 4;
 
     public static void main(String[] args) {
-
         int[][] matriz = {
             {0, 0, 1, 0},
             {1, 0, 1, 0},

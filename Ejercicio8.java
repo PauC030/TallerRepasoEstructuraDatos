@@ -4,7 +4,6 @@ public class Ejercicio8 {
     public static boolean esPalindromo(String palabra) {
         ArrayDeque<Character> deque = new ArrayDeque<>();
 
-        
         for (int i = 0; i < palabra.length(); i++) {
             deque.addLast(palabra.charAt(i));
         }

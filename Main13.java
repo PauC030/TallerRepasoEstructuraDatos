@@ -1,4 +1,3 @@
-
 interface Pagable {
     double calcularSalario();
 }

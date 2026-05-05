@@ -1,8 +1,6 @@
 public class Ejercicio5 {
     public static void main(String[] args) {
-
         int[] numeros = {7, 3, 9, 1, 5, 2, 8};
-
         int n = numeros.length;
 
         for (int i = 0; i < n - 1; i++) {

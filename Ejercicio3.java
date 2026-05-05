@@ -1,6 +1,5 @@
 public class Ejercicio3 {
      public static void main(String[] args) {
-        
         String[] colores = {"tojo", "azul", "verde", "amarillo", "negro", "blanco"};
         
         
